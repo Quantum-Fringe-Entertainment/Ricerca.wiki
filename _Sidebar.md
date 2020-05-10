@@ -4,4 +4,3 @@
 
 **3. [Golden Ratio Obstacle Avoidance](https://github.com/Quantum-Fringe-Entertainment/Ricerca/wiki/Golden-Ratio-Obstacle-Avoidance)**
 
-**References**

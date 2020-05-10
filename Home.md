@@ -3,7 +3,7 @@ Welcome to the Ricerca wiki!
 
 Learn about the hurdles and interesting techniques implemented during the development of the game.
 
-Choose the section from the contents to know about it's implementation.
+Choose the section from the contents on the right to know about it's implementation.
 
 ***
 **Engine Used :** Unity 2019.3 Professional

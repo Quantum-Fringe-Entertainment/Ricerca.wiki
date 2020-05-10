@@ -1,6 +1,6 @@
 #### What is Golden Ratio?
 
-In mathematics, two quantities are in the golden ratio if their ratio is the same as the ratio of their sum to the larger of the two quantities. The figure below illustrates the geometric relationship. Expressed algebraically, for quantities a and b with a > b > 0,
+In mathematics, two quantities are said to be in golden ratio if the ratio of sum of largest and smallest number to smallest number is equal to ratio of largest to smallest number. The figure below illustrates the geometric relationship. Expressed algebraically, for quantities a and b with a > b > 0,
 
 ![](https://upload.wikimedia.org/wikipedia/commons/4/44/Golden_ratio_line.svg)
 

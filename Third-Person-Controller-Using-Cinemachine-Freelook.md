@@ -1,0 +1,1 @@
+This page explains about the implementation of third person controller just like in the games GTA and Control using the cinema chine freelook.

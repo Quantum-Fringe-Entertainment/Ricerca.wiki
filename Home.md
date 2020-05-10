@@ -12,7 +12,7 @@ Choose the section from the contents on the right to know about it's implementat
 [LowpolyRocksPack](),
 [POLYGON Prototype Pack](),
 [LowPolyAnimalsPack](),
-some custom assets are made in [Blender](https://www.blender.org) by me.
+some custom assets are made in [Blender](https://www.blender.org).
 
 
 ***

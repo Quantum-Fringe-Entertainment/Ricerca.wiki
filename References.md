@@ -7,4 +7,4 @@
 4. [The Golden Ratio (why it is so irrational) - Numberphile
 ](https://www.youtube.com/watch?v=sj8Sg8qnjOg)
 
- The following visualisations are a result of this video, if you have any doubts please refer to this video.
+ The visualisations in the colab notebook are a result of this video, if you have any doubts please refer to this video.

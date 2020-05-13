@@ -6,9 +6,9 @@ Learn about the hurdles and interesting techniques implemented during the develo
 Choose the section from the contents on the right to know about it's implementation.
 
 ***
-**Engine Used :** Unity 2019.3 Professional
+**Engine :** Unity 2019.3 Professional
 
-**Assets used :** 
+**Assets :** 
 [LowpolyRocksPack](),
 [POLYGON Prototype Pack](),
 [LowPolyAnimalsPack](),

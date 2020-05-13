@@ -23,5 +23,3 @@ Living in the parts of actic region, Abel and kira have moved on for exploring t
 
 ***
 
-Also read my daily [devlogs]() of the game.
-

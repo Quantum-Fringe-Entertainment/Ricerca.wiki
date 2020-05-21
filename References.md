@@ -8,3 +8,5 @@
 ](https://www.youtube.com/watch?v=sj8Sg8qnjOg) The visualisations in the colab notebook are a result of this video, if you have any doubts please refer to this video.
 
 5. [Boids - Wikipedia](https://en.wikipedia.org/wiki/Boids)
+
+6. Google Colab notebook on Golden Spiral Visualisation <a href="https://colab.research.google.com/drive/11Jx_SEhywmK-pP_F_6GoZ3R7VTzVv0h5#scrollTo=0_gwZiJ8Wkj9"  target="_blank"><img align="left" src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open in Colab" title="Open and Execute in Google Colaboratory"></a>

@@ -20,5 +20,5 @@ In geometry, the golden angle is the smaller of the two angles created by sectio
 
 Do look at the [References](https://github.com/Quantum-Fringe-Entertainment/Ricerca/wiki/References) section for the learning resources that helped me.
 
-#### So how do we use all this to avoid obstacles?
-Well, first thing we need are a bunch of rays in a spherical shape around the player, but how do we know what are those points to draw those rays? That's where we use this golden ratio sphere to generate those points and use those points to draw the rays, and then use those rays for collision detection and choose the best direction to move along with Boid movement rules such as alignment, cohesion and separation.
+## So how do we use all this to avoid obstacles?
+- Well, first thing we need are a bunch of rays in a spherical shape around the player, but how do we know what are those points to draw those rays? That's where we use this golden ratio sphere to generate those points and use those points to draw the rays, and then use those rays for collision detection and choose the best direction to move along with Boid movement rules such as alignment, cohesion and separation.

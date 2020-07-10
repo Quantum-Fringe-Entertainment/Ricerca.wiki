@@ -69,5 +69,7 @@ As with most artificial life simulations, Boids is an example of emergent behavi
 
 **Cohesion:** steer to move towards the average position (center of mass) of local flockmates.
 
+### So How do we apply this ?
+
 #### Well, first thing we need are a bunch of rays in a spherical shape around the player, but how do we know what are those points to draw those rays? That's where we use this golden ratio sphere to generate those points and use those points to draw the rays, and then use those rays for collision detection and choose the best direction to move along with Boid movement rules such as alignment, cohesion and separation.
 
